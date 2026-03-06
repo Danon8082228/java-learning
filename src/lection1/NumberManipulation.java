@@ -7,7 +7,7 @@ public class NumberManipulation {
         Scanner input = new Scanner(System.in);
 
         System.out.print("Введите трехзначное число: ");
-        int number = input.nextInt(); // Читаем целое число [cite: 9]
+        int number = input.nextInt();
 
         int hundreds = number / 100;
         int tens = (number / 10) % 10;
